@@ -5,12 +5,6 @@ from dotenv import load_dotenv
 import os
 
 load_dotenv()
-llm = ChatGoogleGenerativeAI(
-    model="gemini-2.5-flash",
-    vertexai=True,
-    project=os.getenv("GOOGLE_CLOUD_PROJECT"),
-)
-
 
 def get_llm(model: str) -> BaseChatModel:
     return ChatGoogleGenerativeAI(
